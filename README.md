@@ -1,4 +1,3 @@
-<!-- header -->
 <div align="center">
 
 ```
@@ -9,58 +8,45 @@
     |_|        |_|                       |___/
 ```
 
-**software engineer · OS builder · ecosystem architect**
-
-*I write code. Then I write tools to write code better. Then I build an OS to run those tools on.*
+**Software Engineer | Embedded Systems | Developer Tooling**
 
 </div>
 
 ---
 
-## 🧠 about me
+## About
 
-- 🖥️ Building **HepOS** — a custom OS from the ground up, with friends, for fun, for real
-- 🔧 Competing against `hep` and `git` with my own **VCS** — because version control deserves better
-- 🌐 Crafting the **bro ecosystem** — a whole universe of tools, built bro-first
-- 🛠️ Writing my own **broIDE** — a vim clone, because even my editor needed to be mine
-- 🧬 Currently: learning to build a kernel completely **independent of everything that exists today**
-- ☕ Fueled by curiosity, caffeine, and the audacity to think "I could build that myself"
+I am a software engineer focused on low-level and embedded systems, working primarily in C, C++, and Assembly. My interests center on systems where correctness matters: version control, editors, and flight control.
 
----
-
-## 🚀 what i'm building
-
-| project | what it is | status |
-|--------|------------|--------|
-| 🖥️ **HepOS** | A custom OS built from scratch. No shortcuts. | 🔨 in progress |
-| 🌿 **bro** | A VCS that competes with git and hep | ⚡ active dev |
-| 🌐 **bro ecosystem** | Tools, packages, integrations — the whole thing | 🌱 growing |
-| 📝 **broIDE** | A vim clone. My vim clone. | 🔧 in use |
-
-> *"Why use existing tools when you can spend 3x the time building better ones?"*
-> — me, every weekend
+- Building a flight controller for a VTOL tiltrotor RC jet on the ESP32-S3, with the control loop and mixer written from scratch.
+- Developing a flight-log analysis pipeline that converts raw logs into oscillation spectra and step-response metrics, then uses an LLM to produce tuning recommendations.
+- Developing **bro**, a version control system, and **broIDE**, a modal text editor.
+- Studying kernel development and low-level systems design.
 
 ---
 
-## 🛠️ tech stack
+## Projects
 
-**languages**
-`C` `C++` `C#` `Assembly` `SQL`
-
-**tools & infra**
-`Arch Linux` `Docker` `QEMU` `GDB` `Make` `LLVM` `broIDE`
-
-**currently learning**
-`kernel development` `independent OS architecture` `building from absolute zero`
-
----
-
-## 📬 find me
-
-- 📧 email: repio.yt96@gmail.com
+| Project | Description | Status |
+|---|---|---|
+| **VTOL Flight Controller** | ESP32-S3 firmware for a tilting-rotor RC jet: rate and self-level PID control, a tilt-schedule mixer that blends hover and cruise control authority, CRSF receiver input, and buffered SD-card flight logging | Firmware written; bench testing next |
+| **Flight-Log Analyzer** | Python tooling for oscillation (PSD) analysis, step-response metrics, tilt-transition quality, and LLM-generated tuning reports | Working on test data |
+| **FC Carrier Board** | EasyEDA PCB for the ESP32-S3 DevKit, SPI IMU, microSD, receiver, and six servo/ESC outputs | Designed; not yet fabricated |
+| **bro** | A version control system | Active development |
+| **broIDE** | A vim-style modal editor | In daily use |
 
 ---
 
-<div align="center">
-  <sub>⭐ if you find my stuff interesting, star a repo — it keeps the delusion alive</sub>
-</div>
+## Tech Stack
+
+**Languages:** C, C++, C#, Assembly, Python, SQL
+
+**Tools and infrastructure:** Arch Linux, Docker, QEMU, GDB, Make, LLVM, PlatformIO, EasyEDA, NumPy, SciPy, matplotlib
+
+**Currently learning:** control systems, sensor fusion, VTOL flight dynamics, PCB design, kernel development
+
+---
+
+## Contact
+
+Email: repio.yt96@gmail.com
